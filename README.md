@@ -39,7 +39,7 @@
 
 ### 📌 Featured projects
 
-- **[StockMaker](https://github.com/icarboni/material-stock)** — Shopify-integrated inventory manager for makers: bill-of-materials, production planning, purchasing and sales analytics. React Router 7, TypeScript, Prisma/PostgreSQL, hexagonal architecture, Docker + CI.
+- **[StockMaker](https://github.com/icarboni/material-stock)** ([live demo](https://shopify-stock-integration.vercel.app)) — Inventory and production planning for small makers who sell on Shopify: product analytics, material run-out forecasts, bill-of-materials costing and purchasing. React Router 7, TypeScript, Prisma/PostgreSQL, shadcn/ui, hexagonal architecture, tests + CI.
 
 ---
 
